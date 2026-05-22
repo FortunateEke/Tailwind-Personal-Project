@@ -4,22 +4,21 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Digital Agency</title>
+  <link rel="stylesheet" href="./CSS/output.css">
 
-  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
 
-  <style>
-    body{
-      background:#050816;
-    }
-  </style>
+  
 </head>
-<body class="text-white font-sans">
+<body class="text-white font-sans bg-[#0f172a]">
 
   <!-- Navbar -->
   <header class="max-w-7xl mx-auto px-6 py-5 flex justify-between items-center">
     
-    <div class="text-2xl font-bold text-blue-500">
-      NEXUS
+    <div class="text-2xl font-bold text-white">
+       <span class="bg-[#3b82fb] py-4 px-6 rounded 2x1"><i class="fa-solid fa-bolt"></i>
+      </span>
+       NEXUS
     </div>
 
     <nav class="hidden md:flex gap-8 text-gray-300">
@@ -71,7 +70,7 @@
   </section>
 
   <!-- Services -->
-  <section class="max-w-7xl mx-auto px-6 py-20">
+  <section class="max-w-7xl mx-auto px-6 py-2 bg-[#152032]">
 
     <div class="text-center mb-14">
       <h2 class="text-4xl font-bold mb-4">Our Services</h2>
@@ -83,9 +82,8 @@
     <div class="grid md:grid-cols-3 gap-8">
 
       <!-- Card -->
-      <div class="bg-[#0f172a] p-8 rounded-2xl border border-gray-800 hover:border-blue-500 transition">
-        <div class="w-14 h-14 bg-blue-500 rounded-xl flex items-center justify-center mb-6">
-          💻
+      <div class="bg-[#152032] p-8 rounded-2xl border border-gray-800 hover:border-blue-500 transition">
+        <div class="w-14 h-14 bg-blue-500 rounded-xl flex items-center justify-center mb-6"><i class="fa-solid fa-code"></i>
         </div>
 
         <h3 class="text-2xl font-semibold mb-4">
@@ -98,9 +96,9 @@
       </div>
 
       <!-- Card -->
-      <div class="bg-[#0f172a] p-8 rounded-2xl border border-gray-800 hover:border-green-500 transition">
-        <div class="w-14 h-14 bg-green-500 rounded-xl flex items-center justify-center mb-6">
-          📱
+      <div class="bg-[#152032] p-8 rounded-2xl border border-gray-800 hover:border-green-500 transition">
+        <div class="w-14 h-14 bg-[#22c55e] rounded-xl flex items-center justify-center mb-6"><i class="fa-solid fa-mobile-screen-button"></i>
+       
         </div>
 
         <h3 class="text-2xl font-semibold mb-4">
@@ -113,9 +111,9 @@
       </div>
 
       <!-- Card -->
-      <div class="bg-[#0f172a] p-8 rounded-2xl border border-gray-800 hover:border-purple-500 transition">
-        <div class="w-14 h-14 bg-purple-500 rounded-xl flex items-center justify-center mb-6">
-          📊
+      <div class="bg-[#152032] p-8 rounded-2xl border border-gray-800 hover:border-purple-500 transition">
+        <div class="w-14 h-14 bg-[#a855f7] rounded-xl flex items-center justify-center mb-6"><i class="fa-solid fa-chart-line"></i>
+          
         </div>
 
         <h3 class="text-2xl font-semibold mb-4">
@@ -176,19 +174,35 @@
     <div class="text-center mb-14">
       <h2 class="text-4xl font-bold mb-4">Get In Touch</h2>
       <p class="text-gray-400">
-        You can reach us using any of the contact channel below.
+        Ready to start your project? Let's discuss how we can help you achieve your goal.
       </p>
     </div>
 
     <div class="grid md:grid-cols-2 gap-10 bg-[#0f172a] p-10 rounded-3xl">
 
       <!-- Info -->
-      <div class="space-y-6 text-gray-300">
-        <p>📧 contact@nexus.com</p>
-        <p>📞 +2348103681594</p>
-        <p>📍 4 Udokwu Pocket Layout, Enugu</p>
-      </div>
+        <div class="grid md:grid-cols-2 gap-10">
 
+        <!-- Left -->
+        <div class="bg-[#1F2937] p-8 rounded-2xl">
+
+          <div class="flex items-center gap-4 mb-6">
+            <i class="fa-solid fa-envelope text-blue-400"></i>
+            <span>eke.fortunateuche@gmail.com</span>
+          </div>
+
+           <div class="flex items-center gap-4 mb-6">
+            <i class="fa-solid fa-phone text-blue-400"></i>
+            <span>+2348103681594</span>
+          </div>
+
+          <div class="flex items-center gap-4">
+            <i class="fa-solid fa-location-dot text-blue-400"></i>
+            <span>4 Udokwu Pocket Layout, Enugu</span>
+          </div>
+
+        </div>
+      </div>
       <!-- Form -->
       <form class="space-y-5">
 
@@ -224,17 +238,30 @@
   <footer class="border-t border-gray-800 mt-10">
     <div class="max-w-7xl mx-auto px-6 py-6 flex flex-col md:flex-row justify-between items-center text-gray-500">
 
+      <div class="flex items-center gap-2">
+        <div class="bg-blue-500 w8 h-8 rounded-lg flex items-center justify-center font-bold text-white py-4 px-4">
+          <i class="fa-solid fa-bolt"></i>
+        </div>
+
+        <div class="text-white font-family:">
+
+        <h3 class="font-semibold text-lg">
+          Nexus
+        </h3>
+      </div>
+
       <p>© 2025 Nexus. All rights reserved.</p>
 
-      <div class="flex gap-4 mt-4 md:mt-0">
-        <a href="#">X</a>
-        <a href="#">LinkedIn</a>
-        <a href="#">Instagram</a>
-        <a href="#">Facebook</a>
+      <div class="flex gap-4 text-gray-400 text-lg">
+        <i class="fa-brands fa-twitter hover:text-blue-400 cursor-pointer"></i>
+        <i class="fa-brands fa-facebook hover:text-blue-400 cursor-pointer"></i>
+        <i class="fa-brands fa-instagram hover:text-blue-400 cursor-pointer"></i>
       </div>
 
     </div>
   </footer>
+
+
 
 </body>
 </html>
